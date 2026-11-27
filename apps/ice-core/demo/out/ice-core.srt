@@ -1,0 +1,119 @@
+1
+00:00:03,209 --> 00:00:06,517
+Winter step challenges usually end the same way: the
+
+2
+00:00:06,517 --> 00:00:09,889
+marathon runner wins and everyone else stops logging.
+
+3
+00:00:10,339 --> 00:00:13,702
+Ice Core turns every participant into a translucent ice
+
+4
+00:00:13,702 --> 00:00:17,188
+core measured strictly against their own personal normal.
+
+5
+00:00:18,504 --> 00:00:20,948
+Each disc is one day of effort, with a
+
+6
+00:00:20,948 --> 00:00:24,164
+steel ring marking ten points per day at baseline.
+
+7
+00:00:24,614 --> 00:00:28,650
+Switching to the Flags lens isolates dark dust bands
+
+8
+00:00:28,650 --> 00:00:32,764
+where a day tripped our plausibility or spike checks.
+
+9
+00:00:33,573 --> 00:00:37,270
+The Today panel ranks what needs attention right now,
+
+10
+00:00:37,270 --> 00:00:42,363
+starting with Gavin Mercer and a seventy-one-thousand-step dryer reading.
+
+11
+00:00:42,813 --> 00:00:45,633
+Clicking it lifts his core forward into the lab
+
+12
+00:00:45,633 --> 00:00:48,273
+tube inspector so we can read every stratum.
+
+13
+00:00:49,078 --> 00:00:52,415
+The Referee can switch View as to Participant to verify
+
+14
+00:00:52,415 --> 00:00:55,448
+what an everyday teammate sees on their own shelf.
+
+15
+00:00:55,898 --> 00:00:59,122
+A returning-from-injury teammate gets a provisional baseline
+
+16
+00:00:59,122 --> 00:01:01,218
+at eighty percent of the cohort median.
+
+17
+00:01:02,023 --> 00:01:05,481
+In the Referee Desk, every flagged day arrives with
+
+18
+00:01:05,481 --> 00:01:09,413
+its steps per active minute and robust five-MAD threshold.
+
+19
+00:01:09,863 --> 00:01:13,304
+Until cleared, an implausible day scores zero and
+
+20
+00:01:13,304 --> 00:01:15,973
+a robust spike caps at fifteen points.
+
+21
+00:01:16,423 --> 00:01:18,442
+Clearing or rejecting a day writes an
+
+22
+00:01:18,442 --> 00:01:21,443
+immutable ruling and recalculates the rack immediately.
+
+23
+00:01:22,243 --> 00:01:25,014
+On the Team Rack, shelves of three to six
+
+24
+00:01:25,014 --> 00:01:28,933
+people compete on equal footing through mean daily points.
+
+25
+00:01:29,383 --> 00:01:32,236
+Team size cannot help or hurt, and anyone with
+
+26
+00:01:32,236 --> 00:01:35,213
+fewer than three logged days is clearly flagged.
+
+27
+00:01:36,017 --> 00:01:39,466
+Participants log yesterday or today in the Field Log
+
+28
+00:01:39,466 --> 00:01:43,247
+with live points and plausibility feedback before saving.
+
+29
+00:01:43,697 --> 00:01:47,311
+Built on Microsoft Fabric Apps, Ice Core keeps workplace
+
+30
+00:01:47,311 --> 00:01:50,667
+step challenges fair, transparent, and hard to game.
